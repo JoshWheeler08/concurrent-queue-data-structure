@@ -1,0 +1,92 @@
+# Compiled Object Files
+*.o
+*.obj
+*.lo
+
+# Compiled Dynamic Libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static Libraries
+*.a
+*.lib
+*.la
+
+# Executables
+*.exe
+*.out
+*.app
+tests
+test
+
+# Debug Files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Core Dumps
+core
+core.*
+
+# Editor/IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-*
+
+# Valgrind Output
+vgcore.*
+valgrind-out.txt
+*.log
+
+# Test Results
+test_output.txt
+results/
+
+# Build Directories
+build/
+bin/
+obj/
+dist/
+
+# Dependency Files
+*.d
+
+# Assembly Files (generated)
+*.s
+*.asm
+
+# Preprocessed Files
+*.i
+*.ii
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Temporary Files
+*.tmp
+temp/
+tmp/
